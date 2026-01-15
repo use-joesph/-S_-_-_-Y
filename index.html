@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Frames & Sizes | Frame Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-border-all"></i>
+                    <div>
+                        <div>🧡s_@_$_$_Y Gallery</div>
+                        <div class="tagline">Custom Sizes & Premium Frames</div>
+                    </div>
+                </div>
+                <a href="https://wa.me/+2349013488087" class="whatsapp-contact" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Premium Frames in Various Sizes</h1>
+            <p>Choose from our standard sizes or request a custom size. All frames are available in multiple materials including PVC, Wooden, Acrylic, and Borderless options.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Category Filter -->
+            <aside class="category-filter">
+                <h3 class="filter-title">Frame Categories</h3>
+                <ul class="category-list">
+                    <li class="category-item active" data-category="all">
+                        <div>
+                            <i class="fas fa-th category-icon"></i> All Frames
+                        </div>
+                        <i class="fas fa-chevron-down expand-icon"></i>
+                    </li>
+                    <li class="category-item" data-category="pvc">
+                        <div>
+                            <i class="fas fa-layer-group category-icon"></i> PVC Frames
+                        </div>
+                        <i class="fas fa-chevron-down expand-icon"></i>
+                    </li>
+                    <li class="category-item" data-category="wooden">
+                        <div>
+                            <i class="fas fa-tree category-icon"></i> Wooden Frames
+                        </div>
+                        <i class="fas fa-chevron-down expand-icon"></i>
+                    </li>
+                    <li class="category-item" data-category="acrylic">
+                        <div>
+                            <i class="fas fa-gem category-icon"></i> Acrylic Frames
+                        </div>
+                        <i class="fas fa-chevron-down expand-icon"></i>
+                    </li>
+                    <li class="category-item" data-category="borderless">
+                        <div>
+                            <i class="fas fa-square-full category-icon"></i> Borderless Frames
+                        </div>
+                        <i class="fas fa-chevron-down expand-icon"></i>
+                    </li>
+                    <li class="category-item" data-category="wooden-acrylic">
+                        <div>
+                            <i class="fas fa-blender-phone category-icon"></i> Wooden with Acrylic
+                        </div>
+                        <i class="fas fa-chevron-down expand-icon"></i>
+                    </li>
+                    <li class="category-item" data-category="pvc-acrylic">
+                        <div>
+                            <i class="fas fa-object-group category-icon"></i> PVC with Acrylic
+                        </div>
+                        <i class="fas fa-chevron-down expand-icon"></i>
+                    </li>
+                    <li class="category-item" data-category="collages">
+                        <div>
+                            <i class="fas fa-th-large category-icon"></i> Wall Collages
+                        </div>
+                        <i class="fas fa-chevron-down expand-icon"></i>
+                    </li>
+                </ul>
+            </aside>
+
+            <!-- Products Section -->
+            <section class="products-section">
+                <h2 class="section-title">
+                    <i class="fas fa-ruler-combined"></i> Available Sizes
+                </h2>
+                <p class="size-subtitle">All frame categories are available in the following standard sizes:</p>
+                
+                <div class="size-grid">
+                    <!-- Standard sizes will be populated by JavaScript -->
+                </div>
+
+                <!-- Category Details Section (Initially hidden) -->
+                <div class="category-details" id="categoryDetails">
+                    <!-- Content will be dynamically populated -->
+                </div>
+
+                <!-- Custom Size Section -->
+                <div class="custom-size">
+                    <h3>Don't see the size you need?</h3>
+                    <p>We can create custom frames in any size you want! Click the button below to contact us on WhatsApp with your specific size requirements.</p>
+                    <button class="custom-size-btn" id="customSizeBtn">
+                        <i class="fab fa-whatsapp"></i> Request Custom Size
+                    </button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-info-circle"></i> About Us</h3>
+                    <p>We specialize in providing high-quality frames in various sizes and materials to meet all your display needs.</p>
+                </div>
+                <div class="footer-section">
+                    <h3><i class="fas fa-clock"></i> Business Hours</h3>
+                    <p>Mon-Fri: 9:00 AM - 6:00 PM</p>
+                    <p>Saturday: 10:00 AM - 4:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+                <div class="footer-section">
+                    <h3><i class="fas fa-phone-alt"></i> Contact</h3>
+                    <p>Email: info@framegallery.com</p>
+                    <p>Phone: +123 456 7890</p>
+                    <p>WhatsApp: +123 456 7890</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Frame Gallery. All rights reserved.
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
